@@ -1,0 +1,4 @@
+# Cegah eksekusi script di folder upload cover
+<FilesMatch "\.(php|phtml|php\d|phar|cgi|pl|asp|aspx|shtml|shtm|htaccess)$">
+    Require all denied
+</FilesMatch>
