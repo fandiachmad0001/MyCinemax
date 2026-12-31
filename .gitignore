@@ -1,15 +1,12 @@
 node_modules/
 
-# Kredensial lokal — jangan pernah commit
 config/config.php
 .env
 
-# Upload cover pengguna (runtime) — folder & .htaccess tetap ter-track
 assets/uploads/*
 !assets/uploads/.htaccess
 !assets/uploads/.gitkeep
 
-# Sistem operasi & editor
 .DS_Store
 Thumbs.db
 .vscode/
